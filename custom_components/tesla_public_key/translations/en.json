@@ -1,0 +1,76 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tesla public key server",
+        "description": "Configure the public key file path to serve at /.well-known/appspecific/com.tesla.3p.public-key.pem.",
+        "data": {
+          "public_key_path": "Public key file path"
+        },
+        "data_description": {
+          "public_key_path": "Path relative to your Home Assistant configuration directory (for example, tesla_public_key.pem)."
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Tesla public key server",
+        "description": "Update the public key file path served at /.well-known/appspecific/com.tesla.3p.public-key.pem.",
+        "data": {
+          "public_key_path": "Public key file path"
+        },
+        "data_description": {
+          "public_key_path": "Path relative to your Home Assistant configuration directory."
+        }
+      }
+    },
+    "error": {
+      "invalid_path": "The path must be a valid file inside your Home Assistant configuration directory.",
+      "file_not_found": "The specified public key file was not found in your Home Assistant configuration directory.",
+      "cannot_read": "The specified public key file could not be read.",
+      "private_key_not_allowed": "The specified file appears to contain a private key and cannot be served publicly.",
+      "invalid_public_key": "The specified file does not contain a valid PEM-encoded public key."
+    },
+    "abort": {
+      "already_configured": "Tesla public key server is already configured.",
+      "reconfigure_successful": "Tesla public key server was reconfigured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure Tesla public key server",
+        "description": "Update the public key file path.",
+        "data": {
+          "public_key_path": "Public key file path"
+        },
+        "data_description": {
+          "public_key_path": "Path relative to your Home Assistant configuration directory."
+        }
+      }
+    },
+    "error": {
+      "invalid_path": "The path must be a valid file inside your Home Assistant configuration directory.",
+      "file_not_found": "The specified public key file was not found in your Home Assistant configuration directory.",
+      "cannot_read": "The specified public key file could not be read.",
+      "private_key_not_allowed": "The specified file appears to contain a private key and cannot be served publicly.",
+      "invalid_public_key": "The specified file does not contain a valid PEM-encoded public key."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "server_status": {
+        "name": "Server status"
+      }
+    },
+    "sensor": {
+      "key_file_path": {
+        "name": "Key file path"
+      },
+      "key_fingerprint": {
+        "name": "Key fingerprint"
+      },
+      "requests_served": {
+        "name": "Requests served"
+      }
+    }
+  }
+}

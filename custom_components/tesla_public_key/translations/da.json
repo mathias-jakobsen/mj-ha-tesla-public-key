@@ -1,0 +1,76 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tesla public key server",
+        "description": "Konfigurer stien til den offentlige nøglefil, som skal serveres på /.well-known/appspecific/com.tesla.3p.public-key.pem.",
+        "data": {
+          "public_key_path": "Sti til offentlig nøglefil"
+        },
+        "data_description": {
+          "public_key_path": "Sti relativt til din Home Assistant konfigurationsmappe (for eksempel tesla_public_key.pem)."
+        }
+      },
+      "reconfigure": {
+        "title": "Omkonfigurer Tesla public key server",
+        "description": "Opdater stien til den offentlige nøglefil, som serveres på /.well-known/appspecific/com.tesla.3p.public-key.pem.",
+        "data": {
+          "public_key_path": "Sti til offentlig nøglefil"
+        },
+        "data_description": {
+          "public_key_path": "Sti relativt til din Home Assistant konfigurationsmappe."
+        }
+      }
+    },
+    "error": {
+      "invalid_path": "Stien skal pege på en gyldig fil i din Home Assistant konfigurationsmappe.",
+      "file_not_found": "Den angivne nøglefil blev ikke fundet i din Home Assistant konfigurationsmappe.",
+      "cannot_read": "Den angivne nøglefil kunne ikke læses.",
+      "private_key_not_allowed": "Den angivne fil ser ud til at indeholde en privat nøgle og kan ikke serveres offentligt.",
+      "invalid_public_key": "Den angivne fil indeholder ikke en gyldig PEM-kodet offentlig nøgle."
+    },
+    "abort": {
+      "already_configured": "Tesla public key server er allerede konfigureret.",
+      "reconfigure_successful": "Tesla public key server blev omkonfigureret."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Konfigurer Tesla public key server",
+        "description": "Opdater stien til den offentlige nøglefil.",
+        "data": {
+          "public_key_path": "Sti til offentlig nøglefil"
+        },
+        "data_description": {
+          "public_key_path": "Sti relativt til din Home Assistant konfigurationsmappe."
+        }
+      }
+    },
+    "error": {
+      "invalid_path": "Stien skal pege på en gyldig fil i din Home Assistant konfigurationsmappe.",
+      "file_not_found": "Den angivne nøglefil blev ikke fundet i din Home Assistant konfigurationsmappe.",
+      "cannot_read": "Den angivne nøglefil kunne ikke læses.",
+      "private_key_not_allowed": "Den angivne fil ser ud til at indeholde en privat nøgle og kan ikke serveres offentligt.",
+      "invalid_public_key": "Den angivne fil indeholder ikke en gyldig PEM-kodet offentlig nøgle."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "server_status": {
+        "name": "Serverstatus"
+      }
+    },
+    "sensor": {
+      "key_file_path": {
+        "name": "Nøglefilsti"
+      },
+      "key_fingerprint": {
+        "name": "Nøglefingeraftryk"
+      },
+      "requests_served": {
+        "name": "Serverede forespørgsler"
+      }
+    }
+  }
+}

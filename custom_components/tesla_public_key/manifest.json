@@ -1,0 +1,15 @@
+{
+  "domain": "tesla_public_key",
+  "name": "Tesla Public Key Server",
+  "codeowners": ["@mathias-jakobsen"],
+  "config_flow": true,
+  "dependencies": ["http"],
+  "documentation": "https://github.com/mathias-jakobsen/mj-ha-tesla-public-key",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/mathias-jakobsen/mj-ha-tesla-public-key/issues",
+  "quality_scale": "platinum",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "2.0.0"
+}

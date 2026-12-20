@@ -1,0 +1,24 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "server_status": {
+        "default": "mdi:shield-key-outline",
+        "state": {
+          "on": "mdi:shield-key",
+          "off": "mdi:shield-alert-outline"
+        }
+      }
+    },
+    "sensor": {
+      "key_file_path": {
+        "default": "mdi:key-chain"
+      },
+      "key_fingerprint": {
+        "default": "mdi:fingerprint"
+      },
+      "requests_served": {
+        "default": "mdi:counter"
+      }
+    }
+  }
+}
