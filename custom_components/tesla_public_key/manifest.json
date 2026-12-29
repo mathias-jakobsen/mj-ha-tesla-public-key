@@ -1,6 +1,10 @@
 {
   "domain": "tesla_public_key",
   "name": "Tesla Public Key Server",
+  "categories": [
+    "vehicles_transport.cars_evs",
+    "local_services"
+  ],
   "codeowners": ["@mathias-jakobsen"],
   "config_flow": true,
   "dependencies": ["http"],
