@@ -5,9 +5,13 @@
     "vehicles_transport.cars_evs",
     "local_services"
   ],
-  "codeowners": ["@mathias-jakobsen"],
+  "codeowners": [
+    "@mathias-jakobsen"
+  ],
   "config_flow": true,
-  "dependencies": ["http"],
+  "dependencies": [
+    "http"
+  ],
   "documentation": "https://github.com/mathias-jakobsen/mj-ha-tesla-public-key",
   "integration_type": "service",
   "iot_class": "local_polling",
@@ -15,5 +19,5 @@
   "quality_scale": "platinum",
   "requirements": [],
   "single_config_entry": true,
-  "version": "2.0.0"
+  "version": "2.0.1"
 }
